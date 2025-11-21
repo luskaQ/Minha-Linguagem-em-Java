@@ -1,0 +1,4 @@
+y = 5 + 1
+x = (y + 1)*5
+PRINT x
+PRINT y
